@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+	<Product Id="*"
+             Name="CreditCalculator Setup"
+             Language="1033"
+             Version="1.0.0.0"
+             Manufacturer="Pranil Shah"
+             UpgradeCode="{3B8B21CC-C4A1-44D1-A16B-BB8A240878EF}">
+
+		<Package InstallerVersion="200"
+                 Compressed="yes"
+                 InstallScope="perMachine" />
+
+		<MediaTemplate EmbedCab="yes" />
+
+		<Directory Id="TARGETDIR" Name="SourceDir">
+			<Directory Id="ProgramFilesFolder">
+				<Directory Id="INSTALLFOLDER" Name="CreditCalculator" />
+			</Directory>
+		</Directory>
+
+		<DirectoryRef Id="INSTALLFOLDER">
+
+			<Component Id="MainExecutable"
+                       Guid="{3B8B21CC-C4A1-44D1-A16B-BB8A240878EF}">
+
+				<File Id="CreditCalculatorEXE"
+                      Source="$(var.CreditCalculator.TargetPath)"
+                      KeyPath="yes" />
+
+				<File Id="CalculatorOperationsDLL"
+                      Source="$(var.CreditCalculator.TargetDir)CalculatorOperations.dll" />
+
+				<File Id="CalculatorValidationDLL"
+                      Source="$(var.CreditCalculator.TargetDir)CalculatorValidation.dll" />
+
+			</Component>
+
+		</DirectoryRef>
+
+		<Feature Id="ProductFeature"
+                 Title="CreditCalculatorSetup"
+                 Level="1">
+
+			<ComponentRef Id="MainExecutable" />
+
+		</Feature>
+
+	</Product>
+
+</Wix>

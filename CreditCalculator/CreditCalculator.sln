@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreditCalculator", "CreditCalculator.csproj", "{D63084F7-1D5B-45BC-901E-1DB15CAF9648}"
+EndProject
+Project("{930C7802-8A8C-48F9-8165-68863BCCD9DD}") = "CreditCalculatorSetup", "..\CreditCalculatorSetup\CreditCalculatorSetup.wixproj", "{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorOperations", "..\CalculatorOperations\CalculatorOperations.csproj", "{07FF9627-B591-4270-AF5B-6C2D02A56C54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorValidation", "..\CalculatorValidation\CalculatorValidation.csproj", "{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Debug|x86.Build.0 = Debug|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Release|x86.ActiveCfg = Release|Any CPU
+		{D63084F7-1D5B-45BC-901E-1DB15CAF9648}.Release|x86.Build.0 = Release|Any CPU
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Debug|Any CPU.Build.0 = Debug|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Debug|x86.ActiveCfg = Debug|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Debug|x86.Build.0 = Debug|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Release|Any CPU.ActiveCfg = Release|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Release|Any CPU.Build.0 = Release|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Release|x86.ActiveCfg = Release|x86
+		{B6C2ADD3-8342-4475-B2B6-2CBC23740E9E}.Release|x86.Build.0 = Release|x86
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Debug|x86.Build.0 = Debug|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Release|x86.ActiveCfg = Release|Any CPU
+		{07FF9627-B591-4270-AF5B-6C2D02A56C54}.Release|x86.Build.0 = Release|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Debug|x86.Build.0 = Debug|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Release|x86.ActiveCfg = Release|Any CPU
+		{DB6412C2-ED51-49E2-A805-BFFE3D2754AD}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0E3AB221-B370-4D4D-97A2-E91D83D87114}
+	EndGlobalSection
+EndGlobal
